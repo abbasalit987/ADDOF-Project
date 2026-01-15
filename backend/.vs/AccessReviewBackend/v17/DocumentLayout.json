@@ -1,0 +1,474 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\controllers\\setupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\controllers\\setupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\controllers\\comparecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\controllers\\comparecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\controllers\\accessreviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\controllers\\accessreviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\controllers\\accesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\controllers\\accesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\accessuserstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\accessuserstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\applicationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\applicationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\graphuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\graphuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\employeestatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\employeestatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\odbcuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\odbcuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\setupconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\setupconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\models\\signuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\models\\signuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\services\\azuredatalakeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\services\\azuredatalakeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\services\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\services\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\services\\encryptionkeyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\services\\encryptionkeyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\services\\graphroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\services\\graphroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\services\\graphservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\services\\graphservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\services\\idatalakeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\services\\idatalakeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\services\\runtimeconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\services\\runtimeconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|d:\\demo\\accessreviewsso\\addof-backend\\backup-dec15\\accessreviewbackend\\key.bin||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{5E81FF5D-25C7-4303-8943-A0503114F168}|AccessReviewBackend\\AccessReviewBackend.csproj|solutionrelative:accessreviewbackend\\key.bin||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SetupController.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\SetupController.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Controllers\\SetupController.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\SetupController.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Controllers\\SetupController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwDcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T13:23:47.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfigController.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\ConfigController.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Controllers\\ConfigController.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\ConfigController.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Controllers\\ConfigController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:44:06.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompareController.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\CompareController.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Controllers\\CompareController.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\CompareController.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Controllers\\CompareController.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAuwBoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:56:40.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccessReviewController.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\AccessReviewController.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Controllers\\AccessReviewController.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\AccessReviewController.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Controllers\\AccessReviewController.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAuwL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:16:16.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\UserController.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:19:16.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Program.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Program.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Program.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:25:25.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccessController.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\AccessController.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Controllers\\AccessController.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Controllers\\AccessController.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Controllers\\AccessController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAuwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:23:12.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccessUserStatus.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\AccessUserStatus.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\AccessUserStatus.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\AccessUserStatus.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\AccessUserStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T08:16:03.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationModel.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\ApplicationModel.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\ApplicationModel.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\ApplicationModel.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\ApplicationModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:06:50.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\AuditLog.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\AuditLog.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\AuditLog.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T07:32:51.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\Class.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\Class.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:23:14.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GraphUser.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\GraphUser.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\GraphUser.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\GraphUser.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\GraphUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:40:10.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeStatusRequest.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\EmployeeStatusRequest.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\EmployeeStatusRequest.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\EmployeeStatusRequest.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\EmployeeStatusRequest.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:22:32.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:22:47.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OdbcUser.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\OdbcUser.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\OdbcUser.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\OdbcUser.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\OdbcUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T11:13:03.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SetupConfig.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\SetupConfig.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\SetupConfig.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\SetupConfig.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\SetupConfig.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T13:22:04.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SignupRequest.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\SignupRequest.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Models\\SignupRequest.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Models\\SignupRequest.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Models\\SignupRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:23:36.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AzureDataLakeService.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\AzureDataLakeService.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Services\\AzureDataLakeService.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\AzureDataLakeService.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Services\\AzureDataLakeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:30:24.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CryptoHelper.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\CryptoHelper.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Services\\CryptoHelper.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\CryptoHelper.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Services\\CryptoHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T13:23:01.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EncryptionKeyService.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\EncryptionKeyService.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Services\\EncryptionKeyService.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\EncryptionKeyService.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Services\\EncryptionKeyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T13:22:38.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GraphRoleService.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\GraphRoleService.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Services\\GraphRoleService.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\GraphRoleService.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Services\\GraphRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:18:38.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GraphService.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\GraphService.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Services\\GraphService.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\GraphService.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Services\\GraphService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAywBQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:37:18.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDatalakeService.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\IDatalakeService.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Services\\IDatalakeService.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\IDatalakeService.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Services\\IDatalakeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:05:41.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RuntimeConfigService.cs",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\RuntimeConfigService.cs",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\Services\\RuntimeConfigService.cs",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\Services\\RuntimeConfigService.cs",
+              "RelativeToolTip": "AccessReviewBackend\\Services\\RuntimeConfigService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T13:23:24.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\appsettings.json",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\appsettings.json",
+              "RelativeToolTip": "AccessReviewBackend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-08T09:19:59.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "data.json",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\data.json",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\data.json",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\data.json",
+              "RelativeToolTip": "AccessReviewBackend\\data.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T08:46:30.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "key.bin",
+              "DocumentMoniker": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\key.bin",
+              "RelativeDocumentMoniker": "AccessReviewBackend\\key.bin",
+              "ToolTip": "D:\\DEMO\\AccessReviewSSO\\addof-backend\\backup-dec15\\AccessReviewBackend\\key.bin",
+              "RelativeToolTip": "AccessReviewBackend\\key.bin",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-06T08:49:52.357Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 329,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

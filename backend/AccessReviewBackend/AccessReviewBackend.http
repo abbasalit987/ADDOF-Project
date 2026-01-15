@@ -1,0 +1,6 @@
+@AccessReviewBackend_HostAddress = http://localhost:5253
+
+GET {{AccessReviewBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

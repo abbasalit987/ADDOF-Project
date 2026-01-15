@@ -1,0 +1,273 @@
+[
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessController",
+    "Method": "Approve",
+    "RelativePath": "api/access/approve",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "EmployeeStatusRequest",
+        "IsRequired": true
+      },
+      {
+        "Name": "performedBy",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessController",
+    "Method": "Revoke",
+    "RelativePath": "api/access/revoke",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "EmployeeStatusRequest",
+        "IsRequired": true
+      },
+      {
+        "Name": "performedBy",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessReviewController",
+    "Method": "GetApplications",
+    "RelativePath": "api/AccessReview/applications",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessReviewController",
+    "Method": "CreateApplication",
+    "RelativePath": "api/AccessReview/applications",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApplicationModel",
+        "IsRequired": true
+      },
+      {
+        "Name": "performedBy",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessReviewController",
+    "Method": "GetApplicationByName",
+    "RelativePath": "api/AccessReview/applications/{name}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessReviewController",
+    "Method": "UpdateApplication",
+    "RelativePath": "api/AccessReview/applications/{name}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "updated",
+        "Type": "ApplicationModel",
+        "IsRequired": true
+      },
+      {
+        "Name": "performedBy",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessReviewController",
+    "Method": "FetchOdbcData",
+    "RelativePath": "api/AccessReview/fetch-odbc",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.AccessReviewController",
+    "Method": "GetUsers",
+    "RelativePath": "api/AccessReview/users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.CompareController",
+    "Method": "Compare",
+    "RelativePath": "api/Compare",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.CompareController",
+    "Method": "CompareApp",
+    "RelativePath": "api/Compare/{appName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "appName",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "reviewerEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.CompareController",
+    "Method": "CompareITAdmin",
+    "RelativePath": "api/Compare/itadmin/{appName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "appName",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "reviewerEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.ConfigController",
+    "Method": "GetAuth",
+    "RelativePath": "api/config/auth",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.SetupController",
+    "Method": "SaveConfig",
+    "RelativePath": "api/setup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "config",
+        "Type": "AccessReviewBackend.Models.SetupConfig",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.SetupController",
+    "Method": "GetConfig",
+    "RelativePath": "api/setup",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.SetupController",
+    "Method": "UpdateConfig",
+    "RelativePath": "api/setup",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "config",
+        "Type": "AccessReviewBackend.Models.SetupConfig",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.SetupController",
+    "Method": "Status",
+    "RelativePath": "api/setup/status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccessReviewBackend.Controllers.UserController",
+    "Method": "GetUserRole",
+    "RelativePath": "api/user/role",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

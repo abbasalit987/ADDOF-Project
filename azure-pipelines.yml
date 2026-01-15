@@ -1,0 +1,51 @@
+trigger:
+  paths:
+    include:
+      - frontend/*
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+# Adding variable group 
+variables:
+- group: ADDOF-Config
+
+steps:
+# Step 1: Use Node.js 22
+- task: NodeTool@0
+  inputs:
+    versionSpec: '22.x'
+  displayName: 'Install Node.js'
+
+# Step 2: Install dependencies and build
+- script: |
+    cd frontend
+    npm i
+    npm run build
+  displayName: 'Install dependencies and build Vite App'
+  env:
+    VITE_BACKEND_URL: $(BACKEND_URL)
+
+# Step 3: Publish Vite build artifact (dist/)
+- task: PublishBuildArtifacts@1
+  inputs:
+    PathtoPublish: 'frontend/dist'
+    ArtifactName: 'vite-build'
+    publishLocation: 'Container'
+
+- task: DownloadBuildArtifacts@0
+  inputs:
+    buildType: 'current'
+    downloadType: 'single'
+    artifactName: 'vite-build'
+    downloadPath: '$(Pipeline.Workspace)'
+
+- task: AzureWebApp@1
+  inputs:
+    azureSubscription: 'PCSASSURE Microsoft Azure Sponsorship (0a2d21ac-e2ce-45e5-92b2-c1c4fb023b27)'
+    appType: 'webAppLinux'
+    appName: 'addof-fe'
+    package: '$(Pipeline.Workspace)/vite-build'
+    runtimeStack: 'NODE|20-lts'
+    startUpCommand: 'pm2 serve /home/site/wwwroot --no-daemon --spa'
+  displayName: 'Deploy Vite App to Azure Web App'

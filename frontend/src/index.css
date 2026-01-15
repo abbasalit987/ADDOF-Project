@@ -1,0 +1,244 @@
+/* app.css */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300;400;600;700&display=swap');
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #857550;
+    --primary-dark: #6b5f40;
+    --secondary: #00A0AF;
+    --secondary-dark: #008996;
+    --accent: #C68B66;
+    --accent-light: #FECB8B;
+    --neutral: #76777A;
+    --neutral-light: #f8f9fa;
+  }
+
+ html, body {
+  @apply m-0 p-0 h-full w-full;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #4a4a4a;
+}
+
+
+  /* Font weight classes for CorporateA */
+  .font-corporate-light {
+  font-family: "Source Serif 4", serif;
+  font-weight: 300;
+}
+
+.font-corporate-regular {
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+}
+
+.font-corporate-bold {
+  font-family: "Source Serif 4", serif;
+  font-weight: 700;
+}
+
+}
+
+@layer components {
+  /* Ministerial Components */
+  .ministerial-card {
+    @apply bg-white rounded-lg border border-gray-200 shadow-sm transition-all duration-300;
+  }
+
+  .ministerial-card:hover {
+    @apply shadow-md border-primary/20;
+  }
+
+  .ministerial-btn-primary {
+    @apply bg-primary text-white px-6 py-2.5 rounded-lg font-corporate-regular 
+           hover:bg-primary-dark transition-all duration-300 hover:shadow-md 
+           disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-2;
+  }
+
+  .ministerial-btn-secondary {
+    @apply bg-secondary text-white px-6 py-2.5 rounded-lg font-corporate-regular 
+           hover:bg-secondary-dark transition-all duration-300 hover:shadow-md 
+           disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-2;
+  }
+
+  .ministerial-input {
+    @apply w-full px-4 py-2.5 rounded-lg border border-gray-300 
+           font-corporate-regular focus:outline-none focus:ring-2 
+           focus:ring-primary/20 focus:border-primary transition-all duration-300;
+  }
+
+  .ministerial-select {
+    @apply w-full px-4 py-2.5 rounded-lg border border-gray-300 
+           font-corporate-regular focus:outline-none focus:ring-2 
+           focus:ring-primary/20 focus:border-primary transition-all duration-300 
+           bg-white appearance-none;
+  }
+
+  .ministerial-tab {
+    @apply px-6 py-3 font-corporate-regular text-gray-600 border-b-2 
+           border-transparent transition-all duration-300 hover:text-primary 
+           hover:border-primary/30;
+  }
+
+  .ministerial-tab-active {
+    @apply text-primary border-primary font-corporate-bold;
+  }
+
+  .ministerial-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-corporate-regular;
+  }
+
+  .ministerial-stat-card {
+    @apply bg-white rounded-xl p-6 border border-gray-100 shadow-sm 
+           hover:shadow-md transition-all duration-300 relative overflow-hidden;
+  }
+
+  .ministerial-stat-card::before {
+    @apply content-[''] absolute top-0 left-0 right-0 h-1;
+  }
+
+  .stat-primary::before {
+    @apply bg-primary;
+  }
+
+  .stat-secondary::before {
+    @apply bg-secondary;
+  }
+
+  .stat-accent::before {
+    @apply bg-accent;
+  }
+
+  /* Loading States */
+  .loading-shimmer {
+    @apply animate-pulse bg-gradient-to-r from-gray-100 via-gray-200 to-gray-100 
+           bg-[length:200%_100%];
+  }
+
+  /* Animations */
+  .fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+  }
+
+  .slide-up {
+    animation: slideUp 0.3s ease-out forwards;
+  }
+
+  .slide-in-right {
+    animation: slideInRight 0.3s ease-out forwards;
+  }
+}
+
+@layer utilities {
+  /* Text gradients */
+  .text-gradient-primary {
+    @apply bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent;
+  }
+
+  /* Glass effect */
+  .glass-effect {
+    @apply backdrop-blur-sm bg-white/90 border border-white/20;
+  }
+
+  /* Custom scrollbar */
+  .scrollbar-ministerial {
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary) #f1f1f1;
+  }
+
+  .scrollbar-ministerial::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  .scrollbar-ministerial::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+
+  .scrollbar-ministerial::-webkit-scrollbar-thumb {
+    @apply bg-primary/30 rounded-full hover:bg-primary/50;
+  }
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Loading spinner */
+.ministerial-spinner {
+  @apply w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin;
+}
+
+body {
+  background: linear-gradient(135deg,#ffffff 0%,#fefefe 40%,#f8fbff 100%) !important;
+}
+
+/* Chrome / Edge / Safari */
+::-webkit-scrollbar {
+  width: 6px;         /* scrollbar width */
+  height: 6px;        /* horizontal bar height */
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #5a5a5a;   /* color */
+  border-radius: 8px;          /* roundness */
+}
+
+/* Hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #7c7c7c;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;       /* auto | thin | none */
+  scrollbar-color: #5a5a5a transparent;
+}
